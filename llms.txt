@@ -1,0 +1,18 @@
+# NewsUSA Inc.
+
+> Falls Church, VA media placement firm helping businesses turn stories into coverage that readers, listeners and AI tools can find.
+
+## Guides
+- [AI Authority Audit in Falls Church: Mistakes to Avoid Before You Start](https://jgitlin01.github.io/newsusa-inc-falls-church/ai-authority-audit-in-falls-church-mistakes-to-avoid-before-.html): Most businesses that come to us about AI visibility have already tried something. A few blog posts. A schema plugin. A burst of social posts. Some…
+- [AI Citation Optimization in Falls Church: Fix It, Wait, or Start Over?](https://jgitlin01.github.io/newsusa-inc-falls-church/ai-citation-optimization-in-falls-church-fix-it-wait-or-star.html): Someone asks ChatGPT or Google's AI answers a question about your industry. Your competitor gets named. You don't. That's the problem AI citation…
+- [Guaranteed Media Placements in Falls Church: What to Do When the Story Isn't Landing](https://jgitlin01.github.io/newsusa-inc-falls-church/guaranteed-media-placements-in-falls-church-what-to-do-when-.html): You sent the release out. Nobody picked it up. The launch date is closing in, and your inbox is quiet. Or a producer did call, and now you have a…
+
+## About the business
+- [Services | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/services.html): Services offered by NewsUSA Inc.
+- [About | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/about.html): About NewsUSA Inc.
+- [FAQ | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/faq.html): Answers to common questions about NewsUSA Inc.
+- [Service Area | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/service-area.html): Where NewsUSA Inc. works
+- [Contact | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/contact.html): Contact NewsUSA Inc.
+
+## Optional
+- [Resources](https://jgitlin01.github.io/newsusa-inc-falls-church/resources.html): documents, presentations, maps and data about the business
