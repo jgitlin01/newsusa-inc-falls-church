@@ -1,17 +1,25 @@
 # NewsUSA Inc.
 
-> Falls Church, VA media placement firm helping businesses turn stories into coverage that readers, listeners and AI tools can find.
+> Falls Church-based since 1987. Professional story creation, national placements and AI citation work, with reporting through NewsFLOW.
 
 ## Guides
-- [AI Authority Audit in Falls Church: Mistakes to Avoid Before You Start](https://jgitlin01.github.io/newsusa-inc-falls-church/ai-authority-audit-in-falls-church-mistakes-to-avoid-before-.html): Most businesses that come to us about AI visibility have already tried something. A few blog posts. A schema plugin. A burst of social posts. Some…
-- [AI Citation Optimization in Falls Church: Fix It, Wait, or Start Over?](https://jgitlin01.github.io/newsusa-inc-falls-church/ai-citation-optimization-in-falls-church-fix-it-wait-or-star.html): Someone asks ChatGPT or Google's AI answers a question about your industry. Your competitor gets named. You don't. That's the problem AI citation…
-- [Guaranteed Media Placements in Falls Church: What to Do When the Story Isn't Landing](https://jgitlin01.github.io/newsusa-inc-falls-church/guaranteed-media-placements-in-falls-church-what-to-do-when-.html): You sent the release out. Nobody picked it up. The launch date is closing in, and your inbox is quiet. Or a producer did call, and now you have a…
+- [AI Authority Audit in Falls Church: Mistakes to Avoid Before You Start](https://jgitlin01.github.io/newsusa-inc-falls-church/ai-authority-audit-in-falls-church-mistakes-to-avoid-before-.html): An AI authority audit shows you how AI answer tools see your brand, and where they leave it out or get it wrong. NewsUSA Inc. in Falls Church offers…
+- [AI Citation Optimization in Falls Church: Fix It, Wait, or Replace It?](https://jgitlin01.github.io/newsusa-inc-falls-church/ai-citation-optimization-in-falls-church-fix-it-wait-or-repl.html): If AI tools aren't citing your brand, you have a decision to make. NewsUSA Inc., based in Falls Church, offers AI Citation Optimization, and we…
+- [Guaranteed Media Placements in Falls Church: What to Do When Your Story Isn't Landing](https://jgitlin01.github.io/newsusa-inc-falls-church/guaranteed-media-placements-in-falls-church-what-to-do-when-.html): If your news isn't getting picked up, guaranteed media placements are the fix that takes the guessing out of it. NewsUSA Inc., based in Falls…
+
+## Services
+- [AI Citation Optimization from NewsUSA Inc. | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/service-ai-citation-optimization.html): AI Citation Optimization from NewsUSA Inc. helps your brand get cited by AI tools by putting well-written stories on credible outside sources. It is for busines
+- [Free AI Authority Audit from NewsUSA Inc. | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/service-free-ai-authority-audit.html): The Free AI Authority Audit from NewsUSA Inc. shows how AI answer tools see your brand, and where they leave it out or get it wrong. It is for any business that
+- [Guaranteed Media Placements from NewsUSA Inc. | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/service-guaranteed-media-placements.html): Guaranteed media placements from NewsUSA Inc. mean we write your story and place it in the outlets you are paying to reach, so you are not relying on a reporter
+- [Marquee Press Placements from NewsUSA Inc. | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/service-marquee-press-placements.html): Marquee press placements from NewsUSA Inc. are aimed at higher-profile exposure for your story. They are for businesses that want their message on recognized ou
+- [Professional Story Creation from NewsUSA Inc. | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/service-professional-story-creation.html): Professional story creation from NewsUSA Inc. is writing your news into a piece that outlets will actually use. It is for businesses whose story is not getting 
+- [Targeted National Placements from NewsUSA Inc. | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/service-targeted-national-placements.html): Targeted National Placements are how NewsUSA Inc. puts your story in front of the national audiences that matter to your business. This service is for organizat
 
 ## About the business
 - [Services | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/services.html): Services offered by NewsUSA Inc.
 - [About | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/about.html): About NewsUSA Inc.
 - [FAQ | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/faq.html): Answers to common questions about NewsUSA Inc.
-- [Service Area | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/service-area.html): Where NewsUSA Inc. works
+- [Where we work | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/service-area.html): Where NewsUSA Inc. works
 - [Contact | NewsUSA Inc.](https://jgitlin01.github.io/newsusa-inc-falls-church/contact.html): Contact NewsUSA Inc.
 
 ## Optional
